@@ -34,3 +34,8 @@ make -f Makefile.switch
 - **Original Decompilation (`REDRIVER2`):** OpenDriver2 contributors
 
 This repository contains **no copyrighted game assets**. You must supply your own legally obtained copy of *Driver 2*.
+## Pictures
+<img width="1280" height="720" alt="Screenshot 2026-12-28 at 18 57 36" src="https://github.com/user-attachments/assets/0db58f53-7611-4279-bea1-a5c843e8b3bb" />
+<img width="1280" height="720" alt="Screenshot 2026-12-28 at 18 57 27" src="https://github.com/user-attachments/assets/eaec1b6b-5d01-4d8f-9947-d61fe0df2d11" />
+It runs at 29FPS while driving normally
+
